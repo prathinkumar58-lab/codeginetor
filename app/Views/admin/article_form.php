@@ -1,0 +1,55 @@
+<?= $this->extend('layouts/main') ?>
+
+<?= $this->section('content') ?>
+<?php
+$isEdit = !empty($article);
+$role   = session()->get('user_role');
+$action = $isEdit ? site_url('admin/articles/edit/' . $article['id']) : site_url('admin/articles/create');
+?>
+<p><a href="<?= site_url('admin/articles') ?>">Back to admin</a></p>
+<hr>
+
+<h2><?= $isEdit ? 'Edit News' : 'Add News' ?></h2>
+
+<form method="post" action="<?= $action ?>" enctype="multipart/form-data">
+    <?= csrf_field() ?>
+    Title:<br>
+    <input type="text" name="title" size="50" value="<?= esc(old('title', $article['title'] ?? '')) ?>" required><br><br>
+
+    Category:<br>
+    <select name="category_id" required>
+        <?php $selectedCat = old('category_id', $article['category_id'] ?? ''); ?>
+        <?php foreach ($categories as $c): ?>
+            <option value="<?= (int)$c['id'] ?>" <?= (string)$selectedCat === (string)$c['id'] ? 'selected' : '' ?>>
+                <?= esc($c['name']) ?>
+            </option>
+        <?php endforeach; ?>
+    </select><br><br>
+
+    Status:<br>
+    <?php if (in_array($role, ['editor', 'admin'], true)): ?>
+        <?php $selectedStatus = old('status', $article['status'] ?? 'draft'); ?>
+        <select name="status">
+            <option value="draft" <?= $selectedStatus === 'draft' ? 'selected' : '' ?>>Draft</option>
+            <option value="published" <?= $selectedStatus === 'published' ? 'selected' : '' ?>>Published</option>
+        </select>
+    <?php else: ?>
+        <input type="text" value="Draft (Editors publish)" disabled>
+    <?php endif; ?>
+    <br><br>
+
+    Short summary:<br>
+    <textarea name="summary" rows="2" cols="50" required><?= esc(old('summary', $article['summary'] ?? '')) ?></textarea><br><br>
+
+    Full news details:<br>
+    <textarea name="body" rows="6" cols="50" required><?= esc(old('body', $article['body'] ?? '')) ?></textarea><br><br>
+
+    Image (optional):<br>
+    <?php if (!empty($article['image'])): ?>
+        Current image: <?= esc($article['image']) ?><br>
+    <?php endif; ?>
+    <input type="file" name="image"><br><br>
+
+    <button type="submit">Save news</button>
+</form>
+<?= $this->endSection() ?>

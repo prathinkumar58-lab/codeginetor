@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="C:\Users\shree\.gemini\antigravity\scratch\newstech-ci4-final\phpunit.dist.xml" tests="9" assertions="31" errors="0" failures="0" skipped="0" time="2.814939">
+    <testsuite name="App" tests="9" assertions="31" errors="0" failures="0" skipped="0" time="2.814939">
+      <testsuite name="ExampleDatabaseTest" file="C:\Users\shree\.gemini\antigravity\scratch\newstech-ci4-final\tests\database\ExampleDatabaseTest.php" tests="2" assertions="3" errors="0" failures="0" skipped="0" time="0.283672">
+        <testcase name="testModelFindAll" file="C:\Users\shree\.gemini\antigravity\scratch\newstech-ci4-final\tests\database\ExampleDatabaseTest.php" line="17" class="ExampleDatabaseTest" classname="ExampleDatabaseTest" assertions="1" time="0.217063"/>
+        <testcase name="testSoftDeleteLeavesRow" file="C:\Users\shree\.gemini\antigravity\scratch\newstech-ci4-final\tests\database\ExampleDatabaseTest.php" line="28" class="ExampleDatabaseTest" classname="ExampleDatabaseTest" assertions="2" time="0.066608"/>
+      </testsuite>
+      <testsuite name="NewsAppTest" file="C:\Users\shree\.gemini\antigravity\scratch\newstech-ci4-final\tests\feature\NewsAppTest.php" tests="4" assertions="24" errors="0" failures="0" skipped="0" time="2.525009">
+        <testcase name="testPublicHomeCategorySearchAndArticle" file="C:\Users\shree\.gemini\antigravity\scratch\newstech-ci4-final\tests\feature\NewsAppTest.php" line="26" class="NewsAppTest" classname="NewsAppTest" assertions="9" time="0.694038"/>
+        <testcase name="testReaderRoleBlockedFromAdmin" file="C:\Users\shree\.gemini\antigravity\scratch\newstech-ci4-final\tests\feature\NewsAppTest.php" line="46" class="NewsAppTest" classname="NewsAppTest" assertions="1" time="0.633388"/>
+        <testcase name="testReporterCanCreateDraftWithoutImageAndIsBlockedFromOthersArticles" file="C:\Users\shree\.gemini\antigravity\scratch\newstech-ci4-final\tests\feature\NewsAppTest.php" line="59" class="NewsAppTest" classname="NewsAppTest" assertions="5" time="0.600667"/>
+        <testcase name="testEditorCanPublishArticleManageCategoriesAndModerateComments" file="C:\Users\shree\.gemini\antigravity\scratch\newstech-ci4-final\tests\feature\NewsAppTest.php" line="88" class="NewsAppTest" classname="NewsAppTest" assertions="9" time="0.596916"/>
+      </testsuite>
+      <testsuite name="ExampleSessionTest" file="C:\Users\shree\.gemini\antigravity\scratch\newstech-ci4-final\tests\session\ExampleSessionTest.php" tests="1" assertions="1" errors="0" failures="0" skipped="0" time="0.001041">
+        <testcase name="testSessionSimple" file="C:\Users\shree\.gemini\antigravity\scratch\newstech-ci4-final\tests\session\ExampleSessionTest.php" line="10" class="ExampleSessionTest" classname="ExampleSessionTest" assertions="1" time="0.001041"/>
+      </testsuite>
+      <testsuite name="HealthTest" file="C:\Users\shree\.gemini\antigravity\scratch\newstech-ci4-final\tests\unit\HealthTest.php" tests="2" assertions="3" errors="0" failures="0" skipped="0" time="0.005218">
+        <testcase name="testIsDefinedAppPath" file="C:\Users\shree\.gemini\antigravity\scratch\newstech-ci4-final\tests\unit\HealthTest.php" line="12" class="HealthTest" classname="HealthTest" assertions="1" time="0.001977"/>
+        <testcase name="testBaseUrlHasBeenSet" file="C:\Users\shree\.gemini\antigravity\scratch\newstech-ci4-final\tests\unit\HealthTest.php" line="17" class="HealthTest" classname="HealthTest" assertions="2" time="0.003241"/>
+      </testsuite>
+    </testsuite>
+  </testsuite>
+</testsuites>

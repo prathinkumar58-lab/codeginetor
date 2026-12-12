@@ -1,0 +1,17 @@
+Example Database
+ [x] Model find all
+ [x] Soft delete leaves row
+
+Example Session
+ [x] Session simple
+
+Health
+ [x] Is defined app path
+ [x] Base url has been set
+
+News App
+ [x] Public home category search and article
+ [x] Reader role blocked from admin
+ [x] Reporter can create draft without image and is blocked from others articles
+ [x] Editor can publish article manage categories and moderate comments
+
